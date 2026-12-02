@@ -10,17 +10,30 @@ author_profile: true
 
 2027
 ====
-1.  Zhipeng Sun, Fanchun Meng, Zitong Li, Changhu Wang, Tao Ren, Yifan Wang, Wei Ju, Chong Chen, Xian-Sheng Hua, Xiao Luo. <a href="" style="text-decoration: none; border-bottom: none;"><em>STAR: Structure-aware Token Highlighter with Gap Bridging for Enhancing Multimodal Large Language Models</em></a>. *Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining*. [To appear]<br>
-***KDD 2027, <span style="color:red">CCF-A</span>***
 
-1.  Xuanting Fan, Chenyu Wang, Shunge Zou, Qi Zhang, Yifan Wang, Wei Ju, Chong Chen, Xian-Sheng Hua, Xiao Luo. <a href="" style="text-decoration: none; border-bottom: none;"><em>AURORA: Asynchronous Dual Distillation with Trajectory Tracking for Test-time Graph Out-of-Distribution Detection</em></a>. *Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining*. [To appear]<br>
-***KDD 2027, <span style="color:red">CCF-A</span>***
+1.  Junming Zhang, Siyu Yi, **Wei Ju**, Zhonghui Gu. <a href="" style="text-decoration: none; border-bottom: none;"><em>PepALD: Macrocyclic Peptide Generation via Autoregressive Latent Diffusion</em></a>. *Proceedings of the AAAI Conference on Artificial Intelligence*. [To appear]<br>
+***AAAI 2027, <span style="color:red">CCF-A</span>, <span style="color:orange">Corresponding Author</span>***
 
-1.  YifeiXu, Fanchun Meng, Zitong Li, Changhu Wang, Qi Zhang, Yifan Wang, Wei Ju, Chong Chen, Xian-Sheng Hua, Xiao Luo. <a href="" style="text-decoration: none; border-bottom: none;"><em>BULL: Bi-level Robust Transfer with Compatibility-aware Calibration for Graph Domain Adaptation</em></a>. *Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining*. [To appear]<br>
-***KDD 2027, <span style="color:red">CCF-A</span>***
+1.  Caiyang Yu, Changhu Wang, Yunhui Liu, **Wei Ju**, Yifan Wang, Ziyue Qiao, Huiling Chen, Xiao Luo. <a href="" style="text-decoration: none; border-bottom: none;"><em>DANCE: Dynamic Representation Caching with Cyclic Retrieval for Test-time Adaptation of Graph Multi-modal Models</em></a>. *Proceedings of the AAAI Conference on Artificial Intelligence*. [To appear]<br>
+***AAAI 2027, <span style="color:red">CCF-A</span>, <span style="color:orange">Corresponding Author</span>***
 
-1.  Xinyun Liu, Wei Ju, Ziyue Qiao, Xiao Luo. <a href="" style="text-decoration: none; border-bottom: none;"><em>KNIGHT: Key-attended Controlled Decoding with Topological Enhancement for Uncertainty Quantification in LLM-based Recommendation</em></a>. *Proceedings of the 20th Conference of the European Chapter of the Association for Computational Linguistics*. [To appear] <br>
+1.  Xinyun Liu, **Wei Ju**, Ziyue Qiao, Xiao Luo. <a href="" style="text-decoration: none; border-bottom: none;"><em>KNIGHT: Key-attended Controlled Decoding with Topological Enhancement for Uncertainty Quantification in LLM-based Recommendation</em></a>. *Proceedings of the 20th Conference of the European Chapter of the Association for Computational Linguistics*. [To appear] <br>
 ***EACL 2027, <span style="color:orange">Corresponding Author</span>***
+
+1.  Zhipeng Sun, Fanchun Meng, Zitong Li, Changhu Wang, Tao Ren, Yifan Wang, **Wei Ju**, Chong Chen, Xian-Sheng Hua, Xiao Luo. <a href="" style="text-decoration: none; border-bottom: none;"><em>STAR: Structure-aware Token Highlighter with Gap Bridging for Enhancing Multimodal Large Language Models</em></a>. *Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining*. [To appear]<br>
+***KDD 2027, <span style="color:red">CCF-A</span>***
+
+1.  Xuanting Fan, Chenyu Wang, Shunge Zou, Qi Zhang, Yifan Wang, **Wei Ju**, Chong Chen, Xian-Sheng Hua, Xiao Luo. <a href="" style="text-decoration: none; border-bottom: none;"><em>AURORA: Asynchronous Dual Distillation with Trajectory Tracking for Test-time Graph Out-of-Distribution Detection</em></a>. *Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining*. [To appear]<br>
+***KDD 2027, <span style="color:red">CCF-A</span>***
+
+1.  YifeiXu, Fanchun Meng, Zitong Li, Changhu Wang, Qi Zhang, Yifan Wang, **Wei Ju**, Chong Chen, Xian-Sheng Hua, Xiao Luo. <a href="" style="text-decoration: none; border-bottom: none;"><em>BULL: Bi-level Robust Transfer with Compatibility-aware Calibration for Graph Domain Adaptation</em></a>. *Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining*. [To appear]<br>
+***KDD 2027, <span style="color:red">CCF-A</span>***
+
+1.  Shanwen Tan, Haoxiang Cao, Yiwei Fu, **Wei Ju**, Deyi Ji, Qi Zhu, Chaoqun Wang, Shaofeng Zhang. <a href="" style="text-decoration: none; border-bottom: none;"><em>Rethinking Visual Credit Assignment in Multimodal Reinforcement Learning</em></a>. *Proceedings of the AAAI Conference on Artificial Intelligence*. [To appear]<br>
+***AAAI 2027, <span style="color:red">CCF-A</span>***
+
+1.  Zhen Qian, Wenjie Wang, Qi Zhang, **Wei Ju**, Zhuochen Fan, Yifan Wang. <a href="" style="text-decoration: none; border-bottom: none;"><em>LEPA: LLM-Efficient Preference Alignment for Text-Attributed Graph Anomaly Detection</em></a>. *Proceedings of the AAAI Conference on Artificial Intelligence*. [To appear]<br>
+***AAAI 2027, <span style="color:red">CCF-A</span>***
 
 2026
 ====
@@ -159,6 +172,8 @@ author_profile: true
 1.  Chenwei Tang, Ying Wang, Weijia Wang, Wangyang Ying, Jie Liu, Yong Wang, Nanxu Gong, **Wei Ju**, Rong Xiao, Jiancheng Lv. <a href="https://ieeexplore.ieee.org/document/11370240" style="text-decoration: none; border-bottom: none;"><em>IF4FD: Multi-Scale Information Fusion for Zero-Shot Industrial Fault Diagnosis</em></a>. *IEEE Transactions on Industrial Informatics*, 22(4): 3227-3238. [Pub: 2026-2-3]<br>
 ***TII 2026, <span style="color:red">CCF-C, JCR Q1, IF=9.9</span>***
 
+1.  Ye Yuan, Junyu Luo, Guancheng Wan, Jinsheng Huang, Chengwu Liu, Junwei Yang, Yifang Qin, Zhiping Xiao, Qingqing Long, Meng Xiao, Yiqiao Jin, Jianhong Tu, Yuqi Chen, **Wei Ju**, Zhongwei Wan, Yusheng Zhao, Xiao Luo, Yiwei Fu, Chenguang Wang, Ming Zhang. <a href="" style="text-decoration: none; border-bottom: none;"><em>A Comprehensive Survey of Multimodal Foundation Model Evaluation: A Hierarchical Perspective and Extensive Applications</em></a>. *Information Fusion* <br>
+***Information Fusion 2026, <span style="color:red">JCR Q1, IF=17.4</span>***
 
 2025
 ====
