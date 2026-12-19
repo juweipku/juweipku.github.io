@@ -11,6 +11,15 @@ author_profile: true
 2027
 ====
 
+1.  Xin Ma, Wei Ju, Siyu Yi, Yifan Wang, Zhengzhong Zhu, Qingqing Long, Xianggen Liu, Chenwei Tang, Jiancheng Lv. <a href="" style="text-decoration: none; border-bottom: none;"><em>DEAR: Decision Boundary-Aware Open-set Graph Domain Adaptation</em></a>. *International Conference on Learning Representations*, San Francisco, California, United States. <br>
+***ICLR 2027, <span style="color:red">CCF-A</span>, <span style="color:orange">Corresponding Author</span>***
+
+1.  Xin Ma, Wei Ju, Wei Zhang, Siyu Yi, Zhengzhong Zhu, Yifan Wang, Chenwei Tang, Jiancheng Lv. <a href="" style="text-decoration: none; border-bottom: none;"><em>ADHERE: Adaptive Denoising for Robust Hypergraph Clustering</em></a>. *International Conference on Learning Representations*, San Francisco, California, United States. <br>
+***ICLR 2027, <span style="color:red">CCF-A</span>, <span style="color:orange">Corresponding Author</span>***
+
+1.  Haiyang Zeng, Qiyou Wu, Yaming Lv, Siyu Yi, Yifan Wang, Wei Ju. <a href="" style="text-decoration: none; border-bottom: none;"><em>GRASP: Adaptive Context with Regulatory Partner Supervision for GRN Inference</em></a>. *International Conference on Learning Representations*, San Francisco, California, United States. <br>
+***ICLR 2027, <span style="color:red">CCF-A</span>, <span style="color:orange">Corresponding Author</span>***
+
 1.  Junming Zhang, Siyu Yi, **Wei Ju**, Zhonghui Gu. <a href="" style="text-decoration: none; border-bottom: none;"><em>PepALD: Macrocyclic Peptide Generation via Autoregressive Latent Diffusion</em></a>. *Proceedings of the AAAI Conference on Artificial Intelligence*. [To appear]<br>
 ***AAAI 2027, <span style="color:red">CCF-A</span>, <span style="color:orange">Corresponding Author</span>***
 
@@ -19,6 +28,15 @@ author_profile: true
 
 1.  Xinyun Liu, **Wei Ju**, Ziyue Qiao, Xiao Luo. <a href="" style="text-decoration: none; border-bottom: none;"><em>KNIGHT: Key-attended Controlled Decoding with Topological Enhancement for Uncertainty Quantification in LLM-based Recommendation</em></a>. *Proceedings of the 20th Conference of the European Chapter of the Association for Computational Linguistics*. [To appear] <br>
 ***EACL 2027, <span style="color:orange">Corresponding Author</span>***
+
+1.  Zhipeng Sun, Fanchun Meng, Boyang Fan, Tao Ren, Yifan Wang, Yiyang Gu, Wei Ju, Chong Chen, Xian-Sheng Hua, Xiao Luo. <a href="" style="text-decoration: none; border-bottom: none;"><em>BEAST: Boundary-aware Semantic Extrapolation with Debiased Topology for Long-Tailed Text-attributed Graph Learning</em></a>. *International Conference on Learning Representations*, San Francisco, California, United States. <br>
+***ICLR 2027, <span style="color:red">CCF-A</span>***
+
+1.  YifeiXu, Qi Zhang, Changhu Wang, Xuanting Fan, Yifan Wang, Yiyang Gu, Wei Ju, Chong Chen, Xian-Sheng Hua, Xiao Luo. <a href="" style="text-decoration: none; border-bottom: none;"><em>PUPPY: Perturbation-aware Topological Purification with Proxy Rectification for Test-time Graph Anomaly Detection</em></a>. *International Conference on Learning Representations*, San Francisco, California, United States. <br>
+***ICLR 2027, <span style="color:red">CCF-A</span>***
+
+1.  Fanchun Meng, Qi Zhang, Qiyun Huang, Yifan Wang, Yuhang Pei, Wei Ju, Yiyang Gu, Jie Yang, Chong Chen, Xian-Sheng Hua, Xiao Luo. <a href="" style="text-decoration: none; border-bottom: none;"><em>COLA: Complementary Context Retrieval with Utility Calibration for Graph Foundation Model Adaptation</em></a>. *International Conference on Learning Representations*, San Francisco, California, United States. <br>
+***ICLR 2027, <span style="color:red">CCF-A</span>***
 
 1.  Zhipeng Sun, Fanchun Meng, Zitong Li, Changhu Wang, Tao Ren, Yifan Wang, **Wei Ju**, Chong Chen, Xian-Sheng Hua, Xiao Luo. <a href="" style="text-decoration: none; border-bottom: none;"><em>STAR: Structure-aware Token Highlighter with Gap Bridging for Enhancing Multimodal Large Language Models</em></a>. *Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining*. [To appear]<br>
 ***KDD 2027, <span style="color:red">CCF-A</span>***
