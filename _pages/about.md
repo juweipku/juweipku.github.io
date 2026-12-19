@@ -43,7 +43,7 @@ Editorial Board Member
 Area Chair / Senior Program Committee Member
 =====
 * **Area Chair**:\\
-2027: ICML, ICLR, AAAI, IJCNN\\
+2027: ICML, ICLR, KDD, AAAI, ACMMM, IJCNN\\
 2026: ICML, ICLR, ARR, KDD, ACMMM, ICASSP, IJCNN, ACML\\
 2025: ICML, ARR, ACMMM, IJCNN, ACML
 
@@ -58,6 +58,8 @@ Area Chair / Senior Program Committee Member
 
 <div id="news-list" markdown="1">
 
+* **2026-12**: Six papers have been accepted by ***ICLR 2026*** !!
+* **2026-12**: Invited to serve as the Area Chair for ACMMM 2027!
 * **2026-12**: Invited to serve as the Area Chair for KDD 2027!
 * **2026-12**: Four papers have been accepted by ***AAAI 2027*** !!
 * **2026-11**: One paper has been accepted by ***Information Fusion 2026*** !!
