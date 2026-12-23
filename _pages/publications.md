@@ -26,6 +26,9 @@ author_profile: true
 1.  Caiyang Yu, Changhu Wang, Yunhui Liu, **Wei Ju**, Yifan Wang, Ziyue Qiao, Huiling Chen, Xiao Luo. <a href="" style="text-decoration: none; border-bottom: none;"><em>DANCE: Dynamic Representation Caching with Cyclic Retrieval for Test-time Adaptation of Graph Multi-modal Models</em></a>. *Proceedings of the AAAI Conference on Artificial Intelligence*. [To appear]<br>
 ***AAAI 2027, <span style="color:red">CCF-A</span>, <span style="color:orange">Corresponding Author</span>***
 
+1.  Junkun Chen, Hengchuang Yin, **Wei Ju**, Lun Hu. <a href="" style="text-decoration: none; border-bottom: none;"><em>SSRA-MDA: A Multi-View Deep Learning Framework for Microbe-Disease Association Prediction via Structural-Semantic Representation Alignment</em></a>. *Bioinformatics* <br>
+***Bioinformatics 2027, <span style="color:red">CCF-A, JCR Q1, IF=5.497</span>, <span style="color:orange">Corresponding Author</span>***
+
 1.  Xinyun Liu, **Wei Ju**, Ziyue Qiao, Xiao Luo. <a href="" style="text-decoration: none; border-bottom: none;"><em>KNIGHT: Key-attended Controlled Decoding with Topological Enhancement for Uncertainty Quantification in LLM-based Recommendation</em></a>. *Proceedings of the 20th Conference of the European Chapter of the Association for Computational Linguistics*. [To appear] <br>
 ***EACL 2027, <span style="color:orange">Corresponding Author</span>***
 
