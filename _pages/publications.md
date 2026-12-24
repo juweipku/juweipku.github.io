@@ -50,10 +50,10 @@ author_profile: true
 1.  YifeiXu, Fanchun Meng, Zitong Li, Changhu Wang, Qi Zhang, Yifan Wang, **Wei Ju**, Chong Chen, Xian-Sheng Hua, Xiao Luo. <a href="" style="text-decoration: none; border-bottom: none;"><em>BULL: Bi-level Robust Transfer with Compatibility-aware Calibration for Graph Domain Adaptation</em></a>. *Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining*. [To appear]<br>
 ***KDD 2027, <span style="color:red">CCF-A</span>***
 
-1.  Shanwen Tan, Haoxiang Cao, Yiwei Fu, **Wei Ju**, Deyi Ji, Qi Zhu, Chaoqun Wang, Shaofeng Zhang. <a href="" style="text-decoration: none; border-bottom: none;"><em>Rethinking Visual Credit Assignment in Multimodal Reinforcement Learning</em></a>. *Proceedings of the AAAI Conference on Artificial Intelligence*. [To appear]<br>
-***AAAI 2027, <span style="color:red">CCF-A</span>***
-
 1.  Zhen Qian, Wenjie Wang, Qi Zhang, **Wei Ju**, Zhuochen Fan, Yifan Wang. <a href="" style="text-decoration: none; border-bottom: none;"><em>LEPA: LLM-Efficient Preference Alignment for Text-Attributed Graph Anomaly Detection</em></a>. *Proceedings of the AAAI Conference on Artificial Intelligence*. [To appear]<br>
+***AAAI 2027, <span style="color:red">CCF-A</span>, <span style="color:orange">Oral Representation</span>***
+
+1.  Shanwen Tan, Haoxiang Cao, Yiwei Fu, **Wei Ju**, Deyi Ji, Qi Zhu, Chaoqun Wang, Shaofeng Zhang. <a href="" style="text-decoration: none; border-bottom: none;"><em>Rethinking Visual Credit Assignment in Multimodal Reinforcement Learning</em></a>. *Proceedings of the AAAI Conference on Artificial Intelligence*. [To appear]<br>
 ***AAAI 2027, <span style="color:red">CCF-A</span>***
 
 1.  Xin Ma, Yifan Wang, Siyu Yi, Qingqing Long, Ziyue Qiao, Chenwei Tang, **Wei Ju**, Jiancheng Lv. <a href="" style="text-decoration: none; border-bottom: none;"><em>UNITE: Unknown-Aware Domain Alignment for Open-Set Graph Domain Adaptation</em></a>. *SCIENCE CHINA Information Sciences* <br>
