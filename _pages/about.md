@@ -24,7 +24,7 @@ Research Interests
 * Deep Learning, Machine Learning, Data Mining
 * Graph Neural Networks, Data-Efficient/Data-Centric Graph Representation Learning, Knowledge Graphs
 * Bioinformatics (Spatial Transcriptomics, Multi-Omics), Drug Discovery
-* Large Language Model, Multi-Agent
+* Large Language Model, Multi-Agent Systems
 * Multimodal Learning, Embodied Intelligence
 * Recommender Systems, Drug/Medicine Recommendation
 * Spatio-temporal Analysis, Traffic Prediction
