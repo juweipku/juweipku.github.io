@@ -56,6 +56,9 @@ author_profile: true
 1.  Zhen Qian, Wenjie Wang, Qi Zhang, **Wei Ju**, Zhuochen Fan, Yifan Wang. <a href="" style="text-decoration: none; border-bottom: none;"><em>LEPA: LLM-Efficient Preference Alignment for Text-Attributed Graph Anomaly Detection</em></a>. *Proceedings of the AAAI Conference on Artificial Intelligence*. [To appear]<br>
 ***AAAI 2027, <span style="color:red">CCF-A</span>***
 
+1.  Xin Ma, Yifan Wang, Siyu Yi, Qingqing Long, Ziyue Qiao, Chenwei Tang, **Wei Ju**, Jiancheng Lv. <a href="" style="text-decoration: none; border-bottom: none;"><em>UNITE: Unknown-Aware Domain Alignment for Open-Set Graph Domain Adaptation</em></a>. *SCIENCE CHINA Information Sciences* <br>
+***SCIS 2027, <span style="color:red">CCF-A, JCR Q1, IF=8.1</span>***
+
 2026
 ====
 1.  **Wei Ju**, Siyu Yi, Kangjie Zheng, Yifan Wang, Ziyue Qiao, Li Shen, Yongdao Zhou, Xiaochun Cao, Jiancheng Lv. <a href="https://openreview.net/forum?id=9jdQLmPUHW" style="text-decoration: none; border-bottom: none;"><em>Compactness and Consistency: A Conjoint Framework for Deep Graph Clustering</em></a>. *International Conference on Learning Representations*, Rio de Janeiro, Brazil. [Pub: 2026-1-26][[Code](https://github.com/juweipku/CoCo)]<br>
