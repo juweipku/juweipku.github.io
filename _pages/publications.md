@@ -119,7 +119,10 @@ author_profile: true
 ***IJCAI 2026, <span style="color:red">CCF-B</span>, <span style="color:orange">Corresponding Author</span>***
 
 1.  Jinghong Tang, Zhijing Wu, Yikun Liu, **Wei Ju**, and Jiyao Wang. <em>Hyperbolic Self-Supervised Pretraining for Hierarchical EEG Representation Learning in Generalizable Parkinson’s Disease Detection</em>. *IEEE International Conference on Bioinformatics and Biomedicine*. [To appear]<br>
-***BIBM 2026, <span style="color:red">CCF-B</span>, <span style="color:orange">Corresponding Author</span>***
+***BIBM 2026, <span style="color:red">CCF-B</span>, <span style="color:orange">Corresponding Author</span>, <span style="color:orange">Corresponding Author</span>***
+
+1.  Jingyu Xing, Chenwei Tang, Xinyu Liu, Deng Xiong, Shudong Huang, **Wei Ju**, Jiancheng Lv, Ziyue Qiao. <a href="https://www.sciencedirect.com/science/article/pii/S0031320326018649" style="text-decoration: none; border-bottom: none;"><em>A Composite Path and Answer Self-Scoring Reward Mechanism for Test-Time Reinforcement Learning</em></a>. *Pattern Recognition*, 183: 114900. [Pub: 2026-9-12]<br>
+***Pattern Recognition 2026, <span style="color:red">CCF-B, JCR Q1, IF=9.1</span>***
 
 1.  Yiyang Gu, Wenrui Wu, Yifang Qin, Taian Guo, Tao Zhe, Jiaru Tang, Zhiping Xiao, Weizhi Zhang, Ziyue Qiao, **Wei Ju**, Dongjie Wang, Xiao Luo, Philip S. Yu, Ming Zhang. <a href="https://openreview.net/forum?id=m2MeiYOJED" style="text-decoration: none; border-bottom: none;"><em>PRISM: Partial-label Relational Inference with Spatial and Spectral Cues</em></a>. *International Conference on Learning Representations*, Rio de Janeiro, Brazil. [Pub: 2026-1-26]<br>
 ***ICLR 2026, <span style="color:red">CCF-A</span>***
@@ -179,9 +182,6 @@ author_profile: true
 ***IJCAI 2026, <span style="color:red">CCF-B</span>***
 
 1.  Jinghong Tang, Lezhi Chen, Siyu Yi, Wei Liu, Mingyang Li, Yifan Wang, Ziyue Qiao, Bin Guo, Xianggen Liu, Jiancheng Lv, **Wei Ju**. <a href="https://www.sciencedirect.com/science/article/pii/S0031320326015499" style="text-decoration: none; border-bottom: none;"><em>stHGNN: Deciphering spatial transcriptomics data via dual hypergraph learning enhancement</em></a>. *Pattern Recognition*, 180: 114585. [Pub: 2026-8-4][[Code](https://github.com/LCDYL/stHGNN)]<br>
-***Pattern Recognition 2026, <span style="color:red">CCF-B, JCR Q1, IF=9.1</span>***
-
-1.  Jingyu Xing, Chenwei Tang, Xinyu Liu, Deng Xiong, Shudong Huang, **Wei Ju**, Jiancheng Lv, Ziyue Qiao. <a href="https://www.sciencedirect.com/science/article/pii/S0031320326018649" style="text-decoration: none; border-bottom: none;"><em>A Composite Path and Answer Self-Scoring Reward Mechanism for Test-Time Reinforcement Learning</em></a>. *Pattern Recognition*, 183: 114900. [Pub: 2026-9-12]<br>
 ***Pattern Recognition 2026, <span style="color:red">CCF-B, JCR Q1, IF=9.1</span>***
 
 1.  Chaoqun Niu, Dongdong Chen, Jizhe Zhou, Jian Wang, Quan-Hui Liu, Caiyang Yu, Yuan Li, **Wei Ju**, Jiancheng Lv. <a href="https://www.sciencedirect.com/science/article/pii/S003132032600676X" style="text-decoration: none; border-bottom: none;"><em>Bones to identity: Generative contrastive fusion for cross-modality medical person identification from skeletal data</em></a>. *Pattern Recognition*, 179: 113711. [Pub: 2026-4-20][[Code](https://github.com/CheltonNiu/Neural-Boneprint)]<br>
