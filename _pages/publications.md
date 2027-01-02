@@ -10,6 +10,8 @@ author_profile: true
 
 2027
 ====
+1.  Caiyang Yu, **Wei Ju**, Siyu Yi, Yifan Wang, Li Shen, Xiaochun Cao, and Ziyue Qiao. <a href="" style="text-decoration: none; border-bottom: none;"><em>Conditional Diffusion Model with Feature Decoupling for Fair Semi-supervised Retrieval</em></a>. *IEEE Transactions on Pattern Analysis and Machine Intelligence* <br>
+***TPAMI 2027, <span style="color:red">CCF-A, JCR Q1, IF=20.4</span>, <span style="color:orange">Corresponding Author</span>***
 
 1.  Xin Ma, **Wei Ju**, Siyu Yi, Yifan Wang, Zhengzhong Zhu, Qingqing Long, Xianggen Liu, Chenwei Tang, Jiancheng Lv. <a href="" style="text-decoration: none; border-bottom: none;"><em>DEAR: Decision Boundary-Aware Open-set Graph Domain Adaptation</em></a>. *International Conference on Learning Representations*, San Francisco, California, United States. <br>
 ***ICLR 2027, <span style="color:red">CCF-A</span>, <span style="color:orange">Corresponding Author</span>***
@@ -25,9 +27,6 @@ author_profile: true
 
 1.  Caiyang Yu, Changhu Wang, Yunhui Liu, **Wei Ju**, Yifan Wang, Ziyue Qiao, Huiling Chen, Xiao Luo. <a href="" style="text-decoration: none; border-bottom: none;"><em>DANCE: Dynamic Representation Caching with Cyclic Retrieval for Test-time Adaptation of Graph Multi-modal Models</em></a>. *Proceedings of the AAAI Conference on Artificial Intelligence*. [To appear]<br>
 ***AAAI 2027, <span style="color:red">CCF-A</span>, <span style="color:orange">Corresponding Author</span>***
-
-1.  Junkun Chen, Hengchuang Yin, **Wei Ju**, Lun Hu. <a href="" style="text-decoration: none; border-bottom: none;"><em>SSRA-MDA: A Multi-View Deep Learning Framework for Microbe-Disease Association Prediction via Structural-Semantic Representation Alignment</em></a>. *Bioinformatics* <br>
-***Bioinformatics 2027, <span style="color:red">CCF-A, JCR Q1, IF=5.497</span>, <span style="color:orange">Corresponding Author</span>***
 
 1.  Xinyun Liu, **Wei Ju**, Ziyue Qiao, Xiao Luo. <a href="" style="text-decoration: none; border-bottom: none;"><em>KNIGHT: Key-attended Controlled Decoding with Topological Enhancement for Uncertainty Quantification in LLM-based Recommendation</em></a>. *Proceedings of the 20th Conference of the European Chapter of the Association for Computational Linguistics*. [To appear] <br>
 ***EACL 2027, <span style="color:orange">Corresponding Author</span>***
@@ -105,6 +104,9 @@ author_profile: true
 
 1.  Boyang Fan, Hengchuang Yin, Siyu Yi, Yifan Wang, Zhicheng Li, Leijiyu Zhou, Jiancheng Lv, **Wei Ju**. <a href="https://academic.oup.com/bioinformatics/article/42/10/btag763/8911834" style="text-decoration: none; border-bottom: none;"><em>CMGL: Confidence-guided Multi-omics Graph Learning for Cancer Subtype Classification</em></a>. *Bioinformatics*, 42(10), btag763. [Pub: 2026-10-12][[Code](https://github.com/fanboyang/CMGL)]<br>
 ***Bioinformatics 2026, <span style="color:red">CCF-A, JCR Q1, IF=5.497</span>, <span style="color:orange">Corresponding Author</span>***
+
+1.  Junkun Chen, Hengchuang Yin, **Wei Ju**, Lun Hu. <a href="" style="text-decoration: none; border-bottom: none;"><em>SSRA-MDA: A Multi-View Deep Learning Framework for Microbe-Disease Association Prediction via Structural-Semantic Representation Alignment</em></a>. *Bioinformatics* <br>
+***Bioinformatics 2027, <span style="color:red">CCF-A, JCR Q1, IF=5.497</span>, <span style="color:orange">Corresponding Author</span>***
 
 1.  Caiyang Yu, **Wei Ju**, Yun Liu, Qingqing Long, Siyu Yi, Yifan Wang, Junyu Luo, Ziyue Qiao. <a href="https://aclanthology.org/2026.findings-emnlp.75/" style="text-decoration: none; border-bottom: none;"><em>Reward-guided Meta-Prompt Evolving with Reflection for LLM Jailbreaking</em></a>. *Findings of the Association for Computational Linguistics: EMNLP 2026*, 1533–1551, Budapest, Hungary. [Pub: 2026-10-24][[Code](https://github.com/yucy324/ROOT)]<br>
 ***EMNLP 2026 Findings, <span style="color:red">CCF-B</span>, <span style="color:orange">Corresponding Author</span>***
