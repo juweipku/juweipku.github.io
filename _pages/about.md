@@ -392,6 +392,9 @@ Selected Publications [[See All](https://juweipku.github.io/publications/)]
 1.  **Wei Ju**, Siyu Yi, Yifan Wang, Zhiping Xiao, Zhengyang Mao, Hourun Li, Yiyang Gu, Yifang Qin, Nan Yin, Senzhang Wang, Xinwang Liu, Philip S Yu, Ming Zhang. <a href="https://ieeexplore.ieee.org/document/11235609" style="text-decoration: none; border-bottom: none;"><em>A Survey of Graph Neural Networks in Real world: Imbalance, Noise, Privacy and OOD Challenges</em></a>. *IEEE Transactions on Pattern Analysis and Machine Intelligence*, 48(3), 3036-3055. [Pub: 2025-11-7]<br>
 ***TPAMI 2025, <span style="color:red">CCF-A, JCR Q1, IF=18.6</span>***
 
+1.  Caiyang Yu, **Wei Ju**, Siyu Yi, Yifan Wang, Li Shen, Xiaochun Cao, and Ziyue Qiao. <a href="" style="text-decoration: none; border-bottom: none;"><em>Conditional Diffusion Model with Feature Decoupling for Fair Semi-supervised Retrieval</em></a>. *IEEE Transactions on Pattern Analysis and Machine Intelligence* <br>
+***TPAMI 2027, <span style="color:red">CCF-A, JCR Q1, IF=20.4</span>, <span style="color:orange">Corresponding Author</span>***
+
 1.  Junyu Luo, Yiyang Gu, Xiao Luo, **Wei Ju**, Yusheng Zhao, Zhiping Xiao, Jingyang Yuan, Ming Zhang. <a href="https://ieeexplore.ieee.org/document/10561561" style="text-decoration: none; border-bottom: none;"><em>GALA: Graph Diffusion-based Alignment with Jigsaw for Source-free Domain Adaptation</em></a>. *IEEE Transactions on Pattern Analysis and Machine Intelligence*, 46(12): 9038-9051. [Pub: 2024-6-18][[Code](https://github.com/luo-junyu/GALA)]<br>
 ***TPAMI 2024, <span style="color:red">CCF-A, JCR Q1, IF=23.6</span>, <span style="color:orange">Corresponding Author</span>***
 
@@ -400,6 +403,15 @@ Selected Publications [[See All](https://juweipku.github.io/publications/)]
 
 1.  **Wei Ju**, Wei Zhang, Siyu Yi, Zhengyang Mao, Yifan Wang, Jingyang Yuan, Zhiping Xiao, Ziyue Qiao, Ming Zhang. <a href="https://proceedings.mlr.press/v306/ju26c.html" style="text-decoration: none; border-bottom: none;"><em>Identifying and Correcting Label Noise for Robust GNNs via Influence Contradiction</em></a>. *Proceedings of the 43rd International Conference on Machine Learning, PMLR*, 306: 54828-54846, Seoul, South Korea. [Pub: 2026-7-6][[Code](https://github.com/wayc04/ICGNN)]<br>
 ***ICML 2026, <span style="color:red">CCF-A</span>***
+
+1.  Xin Ma, **Wei Ju**, Siyu Yi, Yifan Wang, Zhengzhong Zhu, Qingqing Long, Xianggen Liu, Chenwei Tang, Jiancheng Lv. <a href="" style="text-decoration: none; border-bottom: none;"><em>DEAR: Decision Boundary-Aware Open-set Graph Domain Adaptation</em></a>. *International Conference on Learning Representations*, San Francisco, California, United States. <br>
+***ICLR 2027, <span style="color:red">CCF-A</span>, <span style="color:orange">Corresponding Author</span>***
+
+1.  Xin Ma, **Wei Ju**, Wei Zhang, Siyu Yi, Zhengzhong Zhu, Yifan Wang, Chenwei Tang, Jiancheng Lv. <a href="" style="text-decoration: none; border-bottom: none;"><em>ADHERE: Adaptive Denoising for Robust Hypergraph Clustering</em></a>. *International Conference on Learning Representations*, San Francisco, California, United States. <br>
+***ICLR 2027, <span style="color:red">CCF-A</span>, <span style="color:orange">Corresponding Author</span>***
+
+1.  Haiyang Zeng, Qiyou Wu, Yaming Lv, Siyu Yi, Yifan Wang, **Wei Ju**. <a href="" style="text-decoration: none; border-bottom: none;"><em>GRASP: Adaptive Context with Regulatory Partner Supervision for GRN Inference</em></a>. *International Conference on Learning Representations*, San Francisco, California, United States. <br>
+***ICLR 2027, <span style="color:red">CCF-A</span>, <span style="color:orange">Corresponding Author</span>***
 
 1.  Caiyang Yu, **Wei Ju**, Haixin Wang, Yifan Wang, Ziyue Qiao. <a href="https://openreview.net/forum?id=zefuSJ3nOg" style="text-decoration: none; border-bottom: none;"><em>Dynamic Multi-sample Mixup with Gradient Exploration for Open-set Graph Anomaly Detection</em></a>. *International Conference on Learning Representations*, Rio de Janeiro, Brazil. [Pub: 2026-1-26][[Code](https://github.com/yucy324/DEMO)]<br>
 ***ICLR 2026, <span style="color:red">CCF-A</span>, <span style="color:orange">Corresponding Author</span>***
